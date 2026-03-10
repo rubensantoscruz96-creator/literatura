@@ -1,0 +1,1 @@
+Literatura es una aplicación de Escritorio en consola para cargar libros y autores usando el API Gutendex, guardarlos en base de datos y realizar consultas para mostrar en pantalla. Elige la opción deseada del menú para buscar, registrar y listar libros de la biblioteca en línea y gratuita conocida como Proyecto Gutenberg.
